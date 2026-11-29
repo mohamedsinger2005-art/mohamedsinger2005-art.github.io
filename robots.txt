@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohamedsinger2005-art.github.io/sitemap.xml
